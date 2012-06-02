@@ -2,7 +2,7 @@
 
 OVapi is een REST API voor actuele reisinformatie in het stad/streekvervoer van Nederland.
 
-### Timingpointcodes
+### Timingpointcode
 Een timingpointcode is analoog aan een haltebord, elk geel haltebord in Nederland heeft een uniek nummer. Het zogenaamde TimingPointCode. 
 Het opvragen van passages bij OVapi gaat door een request te maken voor kv78turbo.ovapi.nl/tpc/$tpc voor $tpc. 
 Meerdere haltes is ook mogelijk, deze dienen komma gescheiden te worden opgegeven, bijvoorbeeld kv78turbo.ovapi.nl/tpc/$tpc1,$tpc2,$tpc3
@@ -15,7 +15,7 @@ Meerdere haltes is ook mogelijk, deze dienen komma gescheiden te worden opgegeve
             "GVB_95104_5_621_0": {
                 "TransportType": "TRAM", //TransportType TRAM|BUS|BOAT|TRAIN|METRO
                 "DestinationName50": "A'veen Binnenhof", //Naam bestemming in 50 karakters
-                "Y": 483084, //Lengtegraad halte
+                "Longitude": 4.8688099, //Breedtegraad WGS84
                 "TimingPointCode": "074111", //Timingpointcode van halte
                 "WheelChairAccessible": "UNKNOWN", //Toegangkelijkheid voor rolstoelen UNKNOWN|ACCESSIBLE|INACCESSIBLE
                 "LineName": "A'veen Binnenhof - Centraal Station", //Naam van lijn
@@ -35,7 +35,7 @@ Meerdere haltes is ook mogelijk, deze dienen komma gescheiden te worden opgegeve
                 "JourneyNumber": 621, //Ritnummer
                 "LocalServiceLevelCode": "95104", //Geldigheidsvector, wijst naar geldigheid.
                 "LineDirection": "2", //Rijrichting.
-                "X": 119667, //Lengtegraad van halte
+                "Latitude": 52.3345478, //Lengtegraad halte, WGS84
                 "LinePublicNumber": "5", //Lijnnummer wat word gebruikt naar passagiers.
                 "DestinationCode": "AVN", //Bestemmingscode voor intern gebruik.
                 "OperationDate": "2012-06-01", //Dag in dienstregeling.
@@ -53,12 +53,31 @@ Meerdere haltes is ook mogelijk, deze dienen komma gescheiden te worden opgegeve
         },
         "GeneralMessages": { }, //Onbekend
         "Stop": { //Metadeta van gevraagde halte.
-            "Y": 483084, //Breedtegraad WGS84
-            "X": 119667, //Lengtegraad WGS84
+            "Longitude": 4.8688099, //Breedtegraad WGS84
+            "Latitude": 52.3345478, //Lengtegraad WGS84
             "TimingPointName": "De Boelelaan/VU", //Naam halte
             "StopAreaCode": null, //StopAreaCode zou de primary key moeten zijn voor complete halte
             "TimingPointTown": "Amsterdam" //Plaatsnaam
         }
     }
+}`
+### StopAreaCode
+Een stoparea is een verzameling van timingpointcodes ronde dezelfde plek. Het opvragen van passages bij OVapi gaat door een request te maken voor kv78turbo.ovapi.nl/stopareacode/$stopareacode voor $stopareacode. Meerdere stopareacodes gaat middel van een komma gescheiden url, bijvoorbeeld. kv78turbo.ovapi.nl/stopareacode/$stopareacode1,$stopareacode2,$stopareacode3
+Uitvoer is een dicationary met de timingpoints in de stoparea
+
+`{
+
+    "schns": {
+        "57330620": { //uitvoer gelijk aan timingpointcode
+            "Passes": { … }
+        },
+        "57332108": { … },
+        "57332107": { … },
+        "57330221": { … },
+        "57330224": { … },
+        "57330630": { … }
+    }
 
 }`
+
+###
