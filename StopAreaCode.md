@@ -57,7 +57,7 @@ Request information about a StopAreaCode
             "Passes": { }
         }
     }
-}}
+}
 ```
 * Returned are 0 or more passes along this stopareacode. Note that the field DestinationName50, LineName, TargetDepartureTime, TargetArrivalTime, LinePublicNumber, ProductFormulaType are optional as they are depending on static timetable information from Koppelvlak7.
 * HTTP error 404 indicates that the server doesn't recognize the stopareacode.
@@ -68,18 +68,18 @@ Request information about multiple stoparea's in one request.
 ```json
 {
     "schns": {
-        "57330620": { … },
-        "57332108": { … },
-        "57332107": { … },
-        "57330221": { … },
-        "57330224": { … },
-        "57330630": { … }
+        "57330620": { },
+        "57332108": { },
+        "57332107": { },
+        "57330221": { },
+        "57330224": { },
+        "57330630": { }
     },
     "schndz": {
-        "57330640": { … },
-        "57330720": { … },
-        "57330150": { … },
-        "57330140": { … }
+        "57330640": { },
+        "57330720": { },
+        "57330150": { },
+        "57330140": { }
     }
 }
 ```
