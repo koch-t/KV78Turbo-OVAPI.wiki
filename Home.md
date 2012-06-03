@@ -3,7 +3,7 @@ This is the documentation for the REST api provided by this code
 
 Requests
 -----------------
-KV78Turbo is build upon  [passtime](passtime)'s. These are expected times at which a timingpoint is passed.
+KV78Turbo is build upon  [passtime](wiki/passtime)'s. These are expected times at which a timingpoint is passed.
 Requesting this data is done in several ways
 * Per [timingpoint](wiki/TimingPointCode)
 * Per [stoparea](wiki/StopAreaCode)
