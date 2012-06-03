@@ -5,10 +5,10 @@ Requests
 -----------------
 KV78Turbo is build upon  [passtime](passtime)'s. These are expected times at which a timingpoint is passed.
 Requesting this data is done in several ways
-* Per [timingpoint](TimingPointCode)
-* Per [stoparea](StopAreaCode)
-* Per [Line](Line)
-* Per [Journey](Journey)
+* Per [timingpoint](wiki/TimingPointCode)
+* Per [stoparea](wiki/StopAreaCode)
+* Per [Line](wiki/Line)
+* Per [Journey](wiki/Journey)
 
 Etiquette
 -----------------
