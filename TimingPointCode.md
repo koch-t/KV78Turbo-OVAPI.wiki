@@ -96,7 +96,7 @@ Request information about a timingpointcode
 
 Request information about multiple timingpointcodes in one request.
 -----------------
-* `GET /tpc/$timingpointcode1,$timingpointcode2,$timingpointcode3,..` requests multiple timingpointcodes in one request by putting them in a comma seperated list. This is the preferred way to keep the server workload as low as possible. 
+* `GET /tpc/$timingpointcode1,$timingpointcode2,$timingpointcode3,..` requests multiple timingpointcodes in one request by putting them in a comma separated list. This is the preferred way to keep the server workload as low as possible. 
 ```json
 {
     "57330620": {
