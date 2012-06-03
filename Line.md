@@ -9,7 +9,7 @@ Get a list of available Line's
 * LinePublicNumber and LinePlanningnumber are both strings.
 * TransportType is an enum with the following values: BUS, TRAIN, METRO, BOAT,TRAM
 
-```
+```json
 {
     "VTN_1_1": {
         "TransportType": "BUS",
