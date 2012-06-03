@@ -47,7 +47,7 @@ As passtime is a collection of data which tells how late a vehicle will pass a t
                 "TargetArrivalTime": "2012-06-02T16:10:00",
                 "MessageContent": null
             }
-```json
+```
 
 * (optional) TransportType is an enum defining the type of vehicle. Values are BUS,TRAIN,METRO,TRAM,BOAT
 * (optional) DestinationName50 is a string, with 50 characters, defining the destination of the vehicle.
