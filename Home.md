@@ -1,1 +1,19 @@
-Welcome to the KV78Turbo-OVAPI wiki!
+This is the documentation for the REST api provided by this code
+======
+
+Requests
+-----------------
+KV78Turbo is build upon  [passtime](passtime)'s. These are expected times at which a timingpoint is passed.
+Requesting this data is done in several ways
+* Per [timingpoint](TimingPointCode)
+* Per [stoparea](StopAreaCode)
+* Per [Line](Line)
+* Per [Journey](Journey)
+
+Etiquette
+-----------------
+* When requesting multiple objects at the same time, use a comma separated request
+* Don't request too much data. Instead ask for a KV78Turbo license from secretariaat@openov.nl and run this code yourself
+* On the data is the [GOVI license](http://openov.nl/license/GOVI-1.0-TravelInfo) applicable. 
+* It is not allowed to store data for over 30 minutes
+* This data is not suitable for analyzing the performance of the operators.
