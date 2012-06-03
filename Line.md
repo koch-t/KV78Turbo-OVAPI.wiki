@@ -107,7 +107,8 @@ Request information about a Line
     }
 }
 ```
-Request information about multiple stoparea's in one request.
+
+Request information about multiple Line's in one request.
 -----------------
 * `GET /line/$DataOwnerCode1_$LinePlanningNumber1_$LineDirection1,$DataOwnerCode2_$LinePlanningNumber2_$LineDirection2,...` returns multiple Line's in one request.
 ```json
