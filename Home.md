@@ -13,6 +13,7 @@ Requesting this data is done in several ways
 Etiquette
 -----------------
 * When requesting multiple objects at the same time, use a comma separated request
+* Use gzip compression to keep bandwith used lower
 * Don't request too much data. Instead ask for a KV78Turbo license from secretariaat@openov.nl and run this code yourself
 * On the data is the [GOVI license](http://openov.nl/license/GOVI-1.0-TravelInfo) applicable. 
 * It is not allowed to store data for over 30 minutes
