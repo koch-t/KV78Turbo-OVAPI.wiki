@@ -83,7 +83,7 @@ As passtime is a collection of data which tells how late a vehicle will pass a t
 * (optional) LastUpdateTimeStamp the timestamp of the datedpasstime received from Koppelvlak8
 * DestinationCode, unique indentifier of the Destination within the DataOwner domain
 * OperationDate, date of the schedule on which the journey is operatored.
-* SideCode, name of the platform where this timingpoint is located within the StopArea.
+* (optional) SideCode, name of the platform where this timingpoint is located within the StopArea.
 * ProductFormulaType, enum defining the formula this vehicle is marketed on, defined by BISON table E10.
 * (optional) StopAreaCode the code of the stoperea the timingpoint is within
 * (optional) NumberOfCoaches amount of carriages on this pass.
