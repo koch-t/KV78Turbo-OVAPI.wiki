@@ -47,7 +47,8 @@ As passtime is a collection of data which tells how late a vehicle will pass a t
                 "TripStopStatus": "DRIVING",
                 "SubReasonType": null,
                 "TargetArrivalTime": "2012-06-02T16:10:00",
-                "MessageContent": null
+                "MessageContent": null,
+                "JourneyDisrupted": true
             }
 ```
 
@@ -90,8 +91,9 @@ As passtime is a collection of data which tells how late a vehicle will pass a t
 *  SideCode, name of the platform where this timingpoint is located within the StopArea.
 * (always) ProductFormulaType, enum defining the formula this vehicle is marketed on, defined by BISON table E10.
 *  StopAreaCode the code of the stoperea the timingpoint is within
-*  NumberOfCoaches amount of carriages on this pass.
+*  NumberOfCoaches amount of carriages on this pass.http://kv78turbo.ovapi.nl/journey/CXX_117457_F158_1063_0
 * (always) TripStopStatus, indicating the status of the passtime. PLANNED, DRIVING, ARRIVED, PASSED, CANCEL, UNKNOWN
 *  SubReasonType, indicating the disruption, defined by BISON table E12.
 *  TargetArrivalTime, ISO8601 indicating the scheduled time of arrival
 *  MessageContent, string with a message for passengers.
+*  JourneyDisrupted, is set to true if the delay is more than a minute and steadily (more or equal than the time between two updates) increasing
