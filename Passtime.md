@@ -73,7 +73,7 @@ As passtime is a collection of data which tells how late a vehicle will pass a t
 *  Latitude of the timingpoint in WGS84 projection.
 * (key) UserStopCode, identifier of the TimingPoint as used within the DataOwner domain.
 * (always) JourneyStopType. Type of stop within the journey. FIRST, INTERMEDIATE or LAST.
-*  TargetDepartureTime, IS08601 scheduled time as when the vehicle is planned to depart
+* (always) TargetDepartureTime, IS08601 scheduled time as when the vehicle is planned to depart
 * (always) ExpectedArrivalTime, ISO8601 time as when the vehicle is expected to arrive.
 * (always) IsTimingStop, boolean that indicates whether this timingpoint is a timingstop. A timingstop is a stop where vehicle is not allowed to depart earlier than scheduled.
 * TimingPointDataOwnerCode, the integrator defined by BISON table E1.
@@ -94,6 +94,6 @@ As passtime is a collection of data which tells how late a vehicle will pass a t
 *  NumberOfCoaches amount of carriages on this pass.http://kv78turbo.ovapi.nl/journey/CXX_117457_F158_1063_0
 * (always) TripStopStatus, indicating the status of the passtime. PLANNED, DRIVING, ARRIVED, PASSED, CANCEL, UNKNOWN
 *  SubReasonType, indicating the disruption, defined by BISON table E12.
-*  TargetArrivalTime, ISO8601 indicating the scheduled time of arrival
+*  (always) TargetArrivalTime, ISO8601 indicating the scheduled time of arrival
 *  MessageContent, string with a message for passengers.
 *  JourneyDisrupted, is set to true if the delay is more than a minute and steadily (more or equal than the time between two updates) increasing
