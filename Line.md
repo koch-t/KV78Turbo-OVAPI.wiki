@@ -82,18 +82,20 @@ Request information about a Line
             "GVB_95103_5_417_0": { … }
         },
         "Network": {
-            "1": {
-                "IsTimingStop": false,
-                "UserStopOrderNumber": 1,
-                "Longitude": 4.8675123,
-                "TimingPointName": "Binnenhof",
-                "StopAreaCode": null,
-                "TimingPointTown": "Amstelveen",
-                "Latitude": 52.3012422,
-                "TimingPointCode": "074451"
-            },
-            "2": { … },
-            "3": { … }
+            "1984": {
+                 "1": {
+                     "IsTimingStop": false,
+                     "UserStopOrderNumber": 1,
+                     "Longitude": 4.8675123,
+                     "TimingPointName": "Binnenhof",
+                     "StopAreaCode": null,
+                     "TimingPointTown": "Amstelveen",
+                     "Latitude": 52.3012422,
+                     "TimingPointCode": "074451"
+                 },
+                 "2": { … },
+                 "3": { … }
+            }
         },
         "Line": {
             "TransportType": "TRAM",
