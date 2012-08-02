@@ -90,6 +90,7 @@ As passtime is a collection of data which tells how late a vehicle will pass a t
 * (always) OperationDate, date of the schedule on which the journey is operatored.
 *  SideCode, name of the platform where this timingpoint is located within the StopArea.
 * (always) ProductFormulaType, enum defining the formula this vehicle is marketed on, defined by BISON table E10.
+* (always) JourneyPatternCode, identifies the route being travelled by the vehicle
 *  StopAreaCode the code of the stoperea the timingpoint is within
 *  NumberOfCoaches amount of carriages on this pass.http://kv78turbo.ovapi.nl/journey/CXX_117457_F158_1063_0
 * (always) TripStopStatus, indicating the status of the passtime. PLANNED, DRIVING, ARRIVED, PASSED, CANCEL, UNKNOWN
