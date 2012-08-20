@@ -59,7 +59,6 @@ As passtime is a collection of data which tells how late a vehicle will pass a t
 *  AdviceType Category that indicates the type of advice given to the Traveller. Defined by BISON table E13
 *  OperatorCode, if the DataOwner is not the operator of this journey, this will not be null. Defined by BISON table E1.
 * (key) TimingPointCode, String identifier of the timingpoint.
-* (always) WheelChairAccessible. Indicates whether this timingpoint is accessible for wheelchair's. UNKNOWN, ACCESSIBLE, NOTACCESSIBLE
 *  LineName the name of the line the vehicle is driving on.
 * (always) ExpectedDepartureTime. ISO8601 dated time that indiciates the expected departure time, this field is 00:00:00 for the last stop
 * (always) UserStopOrderNumber. Indicates the order of this stop within a journey.
@@ -78,7 +77,8 @@ As passtime is a collection of data which tells how late a vehicle will pass a t
 * (always) IsTimingStop, boolean that indicates whether this timingpoint is a timingstop. A timingstop is a stop where vehicle is not allowed to depart earlier than scheduled.
 * TimingPointDataOwnerCode, the integrator defined by BISON table E1.
 * TimingPointVisualAccessible, boolean whether the the stop has been modified to be more accessible to visually handicapped.
-* TimingPointWheelChairAccessible, boolean whether the stop has been modified to be more accessible to the motorically handicapped. Can be overriden by WheelChairAccessible which indicates whether both the stop and vehicle are modified.
+* TimingPointWheelChairAccessible, boolean whether the timingpoint has been modified to be more accessible to the motorically handicapped. Can be overriden by WheelChairAccessible which indicates whether both the stop and vehicle are modified.
+* (always) WheelChairAccessible. Indicates whether this vehicle is accessible for wheelchair's. UNKNOWN, ACCESSIBLE, NOTACCESSIBLE
 * (key) DataOwnerCode, supplier (and operator) of the passtime, defined by BISON table E1.
 * FortifyOrderNumber, is not 0 if a extra journey is driven to provide for extra capacity.
 * (key) JourneyNumber, tripnumber that defines the n-th journey on this line.
