@@ -79,7 +79,30 @@ Request information about a timingpointcode
                 "MessageContent": null
             },
         },
-        "GeneralMessages": { },
+        "GeneralMessages": {
+            "CXX_2012-10-05_3_ALGEMEEN_35121030": {
+                "MessageCodeNumber": "3",
+                "MeasureType": null,
+                "EffectType": null,
+                "MessageTimeStamp": "2012-10-05T11:11:15",
+                "MeasureContent": null,
+                "MessageDurationType": "ENDTIME",
+                "DataOwnerCode": "CXX",
+                "MessageStartTime": "2012-10-05T00:00:00",
+                "MessageType": "GENERAL",
+                "SubEffectType": null,
+                "SubMeasureType": null,
+                "ReasonContent": "IVM met de harde wind rijden wij via de Reuzenpandasingel",
+                "TimingPointDataOwnerCode": "ALGEMEEN",
+                "MessageEndTime": "2012-10-05T23:59:00",
+                "MessageCodeDate": "2012-10-05",
+                "ReasonType": "4",
+                "EffectContent": null,
+                "TimingPointCode": "35121030",
+                "MessageContent": "IVM met de harde wind rijden wij via de Reuzenpandasingel.",
+                "SubReasonType": "5"
+            }
+        },
         "Stop": {
             "Latitude": 52.3087919,
             "TimingPointName": "Schiphol Centrum, Plaza/NS",
