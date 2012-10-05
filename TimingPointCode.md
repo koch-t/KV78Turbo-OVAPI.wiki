@@ -28,6 +28,7 @@ Get a list of available TimingPointCodes
 Request information about a timingpointcode
 -----------------
 * `GET /tpc/$timingpointcode` will return all the passes, messages and name/position/town/stopareacode for the timingpoint with $timingpointcode.
+* `GET /tpc/$timingpointcode/departures` will return all the departures, messages and name/position/town/stopareacode for the timingpoint with $timingpointcode.
 
 ```json
 {
