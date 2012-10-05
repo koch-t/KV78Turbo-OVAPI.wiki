@@ -35,6 +35,7 @@ Get a list of available StopAreaCodes
 Request information about a StopAreaCode
 -----------------
 * `GET /stopareacode/$stopareacode` will return all the timingpoints and passes along them in the stoparea.
+* `GET /stopareacode/$stopareacode/departures` will return all the timingpoints and departures in the stoparea.
 ```json
 {
     "schns": {
