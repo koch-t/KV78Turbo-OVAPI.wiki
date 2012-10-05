@@ -114,7 +114,7 @@ Request information about a timingpointcode
 }
 ```
 * Returned are 0 or more passes along this timingpoint. Note that the field DestinationName50, LineName, TargetDepartureTime, TargetArrivalTime, LinePublicNumber, ProductFormulaType are optional as they are depending on static timetable information from Koppelvlak7.
-* GeneralMessages are messages destined to display at passengers. This is a future field.
+* GeneralMessages are messages destined to display at passengers. Usually only the MessageContent field is useful for the passenger
 * Stop is an optional field that contains the position, the name, town and stopareacode of this particular timingpoint.
 * HTTP error 404 indicates that the server doesn't recognize the timingpointcode.
 
