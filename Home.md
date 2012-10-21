@@ -14,7 +14,8 @@ Etiquette
 * When requesting multiple objects at the same time, use a comma separated request
 * Use gzip compression to keep bandwith used lower
 * Don't request too much data. Instead ask for a KV78Turbo license from secretariaat@openov.nl and run this code yourself
-* On the data is the [GOVI license](http://openov.nl/license/GOVI-1.0-TravelInfo) applicable. 
+
 The following applies not to GVB, HTM and Veolia Haaglanden. But still we recommend you to obtain a license from OpenOV and get a (free) KV78 feed yourself, if you're interested in analyzing punctualities:
+* On the data is the [GOVI license](http://openov.nl/license/GOVI-1.0-TravelInfo) applicable. 
 * It is not allowed to store data for over 30 minutes.
 * This data is not suitable for analyzing the performance of the operators.
