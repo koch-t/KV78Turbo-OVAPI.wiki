@@ -80,7 +80,7 @@ Request information about a Journey
 
 Request information about multiple Journey's in one request.
 -----------------
-* `GET /stoparea/$journeykey1,journeykey2,..` requests multiple journey's in one request by putting them in a comma separated list. This is the preferred way to keep the server workload as low as possible. 
+* `GET /journey/$journeykey1,journeykey2,..` requests multiple journey's in one request by putting them in a comma separated list. This is the preferred way to keep the server workload as low as possible. 
 
 ```json
 {
