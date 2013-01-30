@@ -4,7 +4,7 @@ A Journey is a collection of the remaining stops and, when applicable, the two l
 
 Get a list of available Journey's
 -----------------
-* `GET /stopareacode/` will return a collection of available keys. These journeys are either planned or currently driving. The value is the amount of stops in the journey.
+* `GET /journey/` will return a collection of available keys. These journeys are either planned or currently driving. The value is the amount of stops in the journey.
 ```json
 {
     "CXX_92440_E080_4048_0": 16,
