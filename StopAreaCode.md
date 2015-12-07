@@ -65,7 +65,7 @@ Request information about a StopAreaCode
 
 Request information about multiple stoparea's in one request.
 -----------------
-* `GET /stoparea/$stopareacodecode1,$stopareacode2,$stopareacode3,..` requests multiple stoparea's in one request by putting them in a comma separated list. This is the preferred way to keep the server workload as low as possible. 
+* `GET /stopareacode/$stopareacodecode1,$stopareacode2,$stopareacode3,..` requests multiple stoparea's in one request by putting them in a comma separated list. This is the preferred way to keep the server workload as low as possible. 
 ```json
 {
     "schns": {
