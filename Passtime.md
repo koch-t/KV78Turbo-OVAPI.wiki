@@ -1,7 +1,7 @@
 Passtime
 ======
 
-As passtime is a collection of data which tells how late a vehicle will pass a timingpoint.
+As passtime is a collection of data which tells at what time a vehicle will pass a timingpoint.
 ```json
 "CXX_93051_M310_4087_0": {
                 "TransportType": "BUS",
