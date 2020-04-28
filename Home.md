@@ -19,4 +19,4 @@ Etiquette
 The following does not apply to GVB, HTM and Veolia Haaglanden but we still recommend that you obtain a license from OpenOV and get a (free) KV78 feed yourself, if you're interested in analyzing punctualities:
 * The [GOVI license](http://openov.nl/license/GOVI-1.0-TravelInfo) license applies to the data.
 * It is not allowed to store data for more than 30 minutes.
-* This data is not suitable for analysing the performance of the operators..
+* This data is not suitable for analysing the performance of the operators.
