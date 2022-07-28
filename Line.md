@@ -38,7 +38,7 @@ Get a list of available Line's
 ```
 Request information about a Line
 -----------------
-* `GET /line/$DataOwnerCode_$LinePlanningNumber_$LineDirection` returns the Actuals, the timingpoints along this line and metadata about this line, such as such as the dataownercode, lineplanningnumber and direction are returned. Optionally also LineName, LinePublicnumber, TransportType and Destination are returned.
+* `GET /line/$DataOwnerCode_$LinePlanningNumber_$LineDirection` returns the Actuals, the timingpoints along this line and metadata about this line, such as the dataownercode, lineplanningnumber and direction are returned. Optionally also LineName, LinePublicnumber, TransportType and Destination are returned.
 * Actuals are the passes closes to the vehicle driving along the route. On the TripStopStatus it can be determined whether the stop is PLANNED or DRIVING along towards that stop, PASSED along that stop, or ARRIVED at the stop.
 * For the stops the fields Longitude, Latitude, StopAreaCode, TimingPointTown, TimingPointName are optionally based on availability in the Koppelvlak 7 database.
 ```json
